@@ -1,0 +1,1165 @@
+{
+  "create_agent": {
+    "description": "Create an agent in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "agent_fields": {
+          "title": "Agent Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "agent_fields"
+      ],
+      "title": "create_agentArguments",
+      "type": "object"
+    }
+  },
+  "create_canned_response": {
+    "description": "Create a canned response in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "canned_response_fields": {
+          "title": "Canned Response Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "canned_response_fields"
+      ],
+      "title": "create_canned_responseArguments",
+      "type": "object"
+    }
+  },
+  "create_canned_response_folder": {
+    "description": "Create a canned response folder in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "create_canned_response_folderArguments",
+      "type": "object"
+    }
+  },
+  "create_contact_field": {
+    "description": "Create a contact field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "contact_field_fields": {
+          "title": "Contact Field Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "contact_field_fields"
+      ],
+      "title": "create_contact_fieldArguments",
+      "type": "object"
+    }
+  },
+  "create_group": {
+    "description": "Create a group in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "group_fields": {
+          "title": "Group Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "group_fields"
+      ],
+      "title": "create_groupArguments",
+      "type": "object"
+    }
+  },
+  "create_solution_article": {
+    "description": "Create a solution article in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "article_fields": {
+          "title": "Article Fields",
+          "type": "object"
+        },
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "folder_id",
+        "article_fields"
+      ],
+      "title": "create_solution_articleArguments",
+      "type": "object"
+    }
+  },
+  "create_solution_category": {
+    "description": "Create a solution category in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "category_fields": {
+          "title": "Category Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "category_fields"
+      ],
+      "title": "create_solution_categoryArguments",
+      "type": "object"
+    }
+  },
+  "create_solution_category_folder": {
+    "description": "Create a solution category folder in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "category_id": {
+          "title": "Category Id",
+          "type": "integer"
+        },
+        "folder_fields": {
+          "title": "Folder Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "category_id",
+        "folder_fields"
+      ],
+      "title": "create_solution_category_folderArguments",
+      "type": "object"
+    }
+  },
+  "create_ticket": {
+    "description": "Create a ticket in Freshdesk",
+    "inputSchema": {
+      "properties": {
+        "additional_fields": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Additional Fields"
+        },
+        "custom_fields": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Custom Fields"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "email": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Email"
+        },
+        "priority": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Priority"
+        },
+        "requester_id": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Requester Id"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Source"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Status"
+        },
+        "subject": {
+          "title": "Subject",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject",
+        "description",
+        "source",
+        "priority",
+        "status"
+      ],
+      "title": "create_ticketArguments",
+      "type": "object"
+    }
+  },
+  "create_ticket_field": {
+    "description": "Create a ticket field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_field_fields": {
+          "title": "Ticket Field Fields",
+          "type": "object"
+        }
+      },
+      "required": [
+        "ticket_field_fields"
+      ],
+      "title": "create_ticket_fieldArguments",
+      "type": "object"
+    }
+  },
+  "create_ticket_note": {
+    "description": "Create a note for a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "body": {
+          "title": "Body",
+          "type": "string"
+        },
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "body"
+      ],
+      "title": "create_ticket_noteArguments",
+      "type": "object"
+    }
+  },
+  "create_ticket_reply": {
+    "description": "Create a reply to a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "body": {
+          "title": "Body",
+          "type": "string"
+        },
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "body"
+      ],
+      "title": "create_ticket_replyArguments",
+      "type": "object"
+    }
+  },
+  "delete_ticket": {
+    "description": "Delete a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id"
+      ],
+      "title": "delete_ticketArguments",
+      "type": "object"
+    }
+  },
+  "delete_ticket_summary": {
+    "description": "Delete the summary of a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id"
+      ],
+      "title": "delete_ticket_summaryArguments",
+      "type": "object"
+    }
+  },
+  "find_company_by_name": {
+    "description": "Find a company by name in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "find_company_by_nameArguments",
+      "type": "object"
+    }
+  },
+  "get_agents": {
+    "description": "Get all agents in Freshdesk with pagination support.",
+    "inputSchema": {
+      "properties": {
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 1,
+          "title": "Page"
+        },
+        "per_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 30,
+          "title": "Per Page"
+        }
+      },
+      "title": "get_agentsArguments",
+      "type": "object"
+    }
+  },
+  "get_contact": {
+    "description": "Get a contact in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "contact_id": {
+          "title": "Contact Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "contact_id"
+      ],
+      "title": "get_contactArguments",
+      "type": "object"
+    }
+  },
+  "get_field_properties": {
+    "description": "Get properties of a specific field by name.",
+    "inputSchema": {
+      "properties": {
+        "field_name": {
+          "title": "Field Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_name"
+      ],
+      "title": "get_field_propertiesArguments",
+      "type": "object"
+    }
+  },
+  "get_ticket": {
+    "description": "Get a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id"
+      ],
+      "title": "get_ticketArguments",
+      "type": "object"
+    }
+  },
+  "get_ticket_conversation": {
+    "description": "Get a ticket conversation in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id"
+      ],
+      "title": "get_ticket_conversationArguments",
+      "type": "object"
+    }
+  },
+  "get_ticket_fields": {
+    "description": "Get ticket fields from Freshdesk.",
+    "inputSchema": {
+      "properties": {},
+      "title": "get_ticket_fieldsArguments",
+      "type": "object"
+    }
+  },
+  "get_tickets": {
+    "description": "Get tickets from Freshdesk with pagination support.",
+    "inputSchema": {
+      "properties": {
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 1,
+          "title": "Page"
+        },
+        "per_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 30,
+          "title": "Per Page"
+        }
+      },
+      "title": "get_ticketsArguments",
+      "type": "object"
+    }
+  },
+  "list_canned_response_folders": {
+    "description": "List all canned response folders in Freshdesk.",
+    "inputSchema": {
+      "properties": {},
+      "title": "list_canned_response_foldersArguments",
+      "type": "object"
+    }
+  },
+  "list_canned_responses": {
+    "description": "List all canned responses in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "folder_id"
+      ],
+      "title": "list_canned_responsesArguments",
+      "type": "object"
+    }
+  },
+  "list_companies": {
+    "description": "List all companies in Freshdesk with pagination support.",
+    "inputSchema": {
+      "properties": {
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 1,
+          "title": "Page"
+        },
+        "per_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 30,
+          "title": "Per Page"
+        }
+      },
+      "title": "list_companiesArguments",
+      "type": "object"
+    }
+  },
+  "list_company_fields": {
+    "description": "List all company fields in Freshdesk.",
+    "inputSchema": {
+      "properties": {},
+      "title": "list_company_fieldsArguments",
+      "type": "object"
+    }
+  },
+  "list_contact_fields": {
+    "description": "List all contact fields in Freshdesk.",
+    "inputSchema": {
+      "properties": {},
+      "title": "list_contact_fieldsArguments",
+      "type": "object"
+    }
+  },
+  "list_contacts": {
+    "description": "List all contacts in Freshdesk with pagination support.",
+    "inputSchema": {
+      "properties": {
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 1,
+          "title": "Page"
+        },
+        "per_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 30,
+          "title": "Per Page"
+        }
+      },
+      "title": "list_contactsArguments",
+      "type": "object"
+    }
+  },
+  "list_groups": {
+    "description": "List all groups in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 1,
+          "title": "Page"
+        },
+        "per_page": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": 30,
+          "title": "Per Page"
+        }
+      },
+      "title": "list_groupsArguments",
+      "type": "object"
+    }
+  },
+  "list_solution_articles": {
+    "description": "List all solution articles in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "folder_id"
+      ],
+      "title": "list_solution_articlesArguments",
+      "type": "object"
+    }
+  },
+  "list_solution_categories": {
+    "description": "List all solution categories in Freshdesk.",
+    "inputSchema": {
+      "properties": {},
+      "title": "list_solution_categoriesArguments",
+      "type": "object"
+    }
+  },
+  "list_solution_folders": {
+    "description": "",
+    "inputSchema": {
+      "properties": {
+        "category_id": {
+          "title": "Category Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "category_id"
+      ],
+      "title": "list_solution_foldersArguments",
+      "type": "object"
+    }
+  },
+  "search_agents": {
+    "description": "Search for agents in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "query": {
+          "title": "Query",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "search_agentsArguments",
+      "type": "object"
+    }
+  },
+  "search_companies": {
+    "description": "Search for companies in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "query": {
+          "title": "Query",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "search_companiesArguments",
+      "type": "object"
+    }
+  },
+  "search_contacts": {
+    "description": "Search for contacts in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "query": {
+          "title": "Query",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "search_contactsArguments",
+      "type": "object"
+    }
+  },
+  "search_tickets": {
+    "description": "Search for tickets in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "query": {
+          "title": "Query",
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "search_ticketsArguments",
+      "type": "object"
+    }
+  },
+  "update_agent": {
+    "description": "Update an agent in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "agent_fields": {
+          "title": "Agent Fields",
+          "type": "object"
+        },
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "agent_id",
+        "agent_fields"
+      ],
+      "title": "update_agentArguments",
+      "type": "object"
+    }
+  },
+  "update_canned_response": {
+    "description": "Update a canned response in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "canned_response_fields": {
+          "title": "Canned Response Fields",
+          "type": "object"
+        },
+        "canned_response_id": {
+          "title": "Canned Response Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "canned_response_id",
+        "canned_response_fields"
+      ],
+      "title": "update_canned_responseArguments",
+      "type": "object"
+    }
+  },
+  "update_canned_response_folder": {
+    "description": "Update a canned response folder in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "folder_id",
+        "name"
+      ],
+      "title": "update_canned_response_folderArguments",
+      "type": "object"
+    }
+  },
+  "update_contact": {
+    "description": "Update a contact in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "contact_fields": {
+          "title": "Contact Fields",
+          "type": "object"
+        },
+        "contact_id": {
+          "title": "Contact Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "contact_id",
+        "contact_fields"
+      ],
+      "title": "update_contactArguments",
+      "type": "object"
+    }
+  },
+  "update_contact_field": {
+    "description": "Update a contact field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "contact_field_fields": {
+          "title": "Contact Field Fields",
+          "type": "object"
+        },
+        "contact_field_id": {
+          "title": "Contact Field Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "contact_field_id",
+        "contact_field_fields"
+      ],
+      "title": "update_contact_fieldArguments",
+      "type": "object"
+    }
+  },
+  "update_group": {
+    "description": "Update a group in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "group_fields": {
+          "title": "Group Fields",
+          "type": "object"
+        },
+        "group_id": {
+          "title": "Group Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "group_id",
+        "group_fields"
+      ],
+      "title": "update_groupArguments",
+      "type": "object"
+    }
+  },
+  "update_solution_article": {
+    "description": "Update a solution article in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "article_fields": {
+          "title": "Article Fields",
+          "type": "object"
+        },
+        "article_id": {
+          "title": "Article Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "article_id",
+        "article_fields"
+      ],
+      "title": "update_solution_articleArguments",
+      "type": "object"
+    }
+  },
+  "update_solution_category": {
+    "description": "Update a solution category in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "category_fields": {
+          "title": "Category Fields",
+          "type": "object"
+        },
+        "category_id": {
+          "title": "Category Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "category_id",
+        "category_fields"
+      ],
+      "title": "update_solution_categoryArguments",
+      "type": "object"
+    }
+  },
+  "update_solution_category_folder": {
+    "description": "Update a solution category folder in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "folder_fields": {
+          "title": "Folder Fields",
+          "type": "object"
+        },
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "folder_id",
+        "folder_fields"
+      ],
+      "title": "update_solution_category_folderArguments",
+      "type": "object"
+    }
+  },
+  "update_ticket": {
+    "description": "Update a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_fields": {
+          "title": "Ticket Fields",
+          "type": "object"
+        },
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "ticket_fields"
+      ],
+      "title": "update_ticketArguments",
+      "type": "object"
+    }
+  },
+  "update_ticket_conversation": {
+    "description": "Update a conversation for a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "body": {
+          "title": "Body",
+          "type": "string"
+        },
+        "conversation_id": {
+          "title": "Conversation Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "conversation_id",
+        "body"
+      ],
+      "title": "update_ticket_conversationArguments",
+      "type": "object"
+    }
+  },
+  "update_ticket_field": {
+    "description": "Update a ticket field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_field_fields": {
+          "title": "Ticket Field Fields",
+          "type": "object"
+        },
+        "ticket_field_id": {
+          "title": "Ticket Field Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_field_id",
+        "ticket_field_fields"
+      ],
+      "title": "update_ticket_fieldArguments",
+      "type": "object"
+    }
+  },
+  "update_ticket_summary": {
+    "description": "Update the summary of a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "body": {
+          "title": "Body",
+          "type": "string"
+        },
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "body"
+      ],
+      "title": "update_ticket_summaryArguments",
+      "type": "object"
+    }
+  },
+  "view_agent": {
+    "description": "View an agent in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "agent_id"
+      ],
+      "title": "view_agentArguments",
+      "type": "object"
+    }
+  },
+  "view_canned_response": {
+    "description": "View a canned response in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "canned_response_id": {
+          "title": "Canned Response Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "canned_response_id"
+      ],
+      "title": "view_canned_responseArguments",
+      "type": "object"
+    }
+  },
+  "view_company": {
+    "description": "Get a company in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "company_id": {
+          "title": "Company Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "company_id"
+      ],
+      "title": "view_companyArguments",
+      "type": "object"
+    }
+  },
+  "view_contact_field": {
+    "description": "View a contact field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "contact_field_id": {
+          "title": "Contact Field Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "contact_field_id"
+      ],
+      "title": "view_contact_fieldArguments",
+      "type": "object"
+    }
+  },
+  "view_group": {
+    "description": "View a group in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "group_id": {
+          "title": "Group Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "group_id"
+      ],
+      "title": "view_groupArguments",
+      "type": "object"
+    }
+  },
+  "view_solution_article": {
+    "description": "View a solution article in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "article_id": {
+          "title": "Article Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "article_id"
+      ],
+      "title": "view_solution_articleArguments",
+      "type": "object"
+    }
+  },
+  "view_solution_category": {
+    "description": "View a solution category in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "category_id": {
+          "title": "Category Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "category_id"
+      ],
+      "title": "view_solution_categoryArguments",
+      "type": "object"
+    }
+  },
+  "view_solution_category_folder": {
+    "description": "View a solution category folder in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "folder_id": {
+          "title": "Folder Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "folder_id"
+      ],
+      "title": "view_solution_category_folderArguments",
+      "type": "object"
+    }
+  },
+  "view_ticket_field": {
+    "description": "View a ticket field in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_field_id": {
+          "title": "Ticket Field Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_field_id"
+      ],
+      "title": "view_ticket_fieldArguments",
+      "type": "object"
+    }
+  },
+  "view_ticket_summary": {
+    "description": "Get the summary of a ticket in Freshdesk.",
+    "inputSchema": {
+      "properties": {
+        "ticket_id": {
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id"
+      ],
+      "title": "view_ticket_summaryArguments",
+      "type": "object"
+    }
+  }
+}
